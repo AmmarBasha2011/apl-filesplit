@@ -1,20 +1,20 @@
 {
-  "name": "filesplit",
-  "package": "filesplit",
-  "version": "1.0.0",
-  "title": "مكتبة filesplit — مكتبة filesplit للغة APL للغة APL",
-  "description": "مكتبة filesplit للغة APL. كلمات عربية للغة APL تلف حزمة filesplit.",
-  "entry": "filesplit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "filesplit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "filesplit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-filesplit"
+ "name": "filesplit",
+ "package": "filesplit",
+ "version": "1.0.0",
+ "title": "مكتبة filesplit للغة APL",
+ "description": "مكتبة filesplit للغة APL. كلمات عربية للغة APL تلف حزمة filesplit.",
+ "entry": "filesplit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "filesplit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "filesplit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-filesplit"
 }
