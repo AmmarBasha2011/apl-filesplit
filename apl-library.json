@@ -3,7 +3,7 @@
  "package": "filesplit",
  "version": "1.0.0",
  "title": "مكتبة filesplit للغة APL",
- "description": "مكتبة filesplit للغة APL. كلمات عربية للغة APL تلف حزمة filesplit.",
+ "description": "تقسيم الملفات الكبيرة وإعادة دمجها بأسماء عربية: التقسيم بالحجم وبعدد الأسطر.",
  "entry": "filesplit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
